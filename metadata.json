@@ -1,0 +1,8 @@
+{
+  "name": "命运之镜终极版API",
+  "description": "An AI-powered Tarot divination experience using vision and action recognition to reveal your inner truth through the Mirror of Fate.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
